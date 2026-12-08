@@ -1,2 +1,0 @@
-import{s as e}from"./unseal.DuI0xk6J.js";e(!0);var t=[[`3 SEP 2020`,3,1],[`19 SEP 2021`,6,2],[`25 APR 2021`,5,1],[`20 JUN 2021`,3,2],[`22 AUG 2021`,4,1],[`5 DEC 2021`,3,3],[`6 FEB 2022`,5,8],[`7 MAR 2021`,3,2]],n=(e,t)=>String(e).padEnd(t,` `),r=[`DO NOT RESEARCH`,``,`${n(`BOOK CLUB`,14)}${n(`WORD`,7)}LETTER`,...t.map(([e,t,r])=>`${n(e,14)}${n(t,7)}${r}`),``,`PUBLISHING · FIND`];console.log(`%c${r.join(`
-`)}`,`font: 12px/1.6 "IBM Plex Mono", ui-monospace, monospace; color: #18F818; background: #000; padding: 10px 14px;`);
